@@ -151,6 +151,33 @@ body {
   transform: scale(1.15);
 }
 
+/* Tablets  */
+@media (max-width: 1024px) {
+  .app-header {
+    padding: 15px 25px;
+  }
+
+  .palette-grid {
+    padding: 20px;
+    gap: 12px;
+  }
+
+  .card-footer {
+    padding: 8px 10px;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .footer-controls {
+    gap: 8px;
+  }
+
+  .hex-code {
+    font-size: 14px;
+  }
+}
+
+/*  mobile view */
 @media (max-width: 768px) {
   .app-header {
     flex-direction: column;
@@ -171,5 +198,10 @@ body {
 
   .color-card {
     height: 120px;
+  }
+
+  .card-footer {
+    flex-direction: row;
+    padding: 12px 16px;
   }
 }
