@@ -1,0 +1,27 @@
+:root {
+  --bg-main: #f8f9fa;
+  --bg-card-footer: #ffffff;
+  --text-primary: #2d3436;
+  --color-accent: #6c5ce7;
+
+  --color-success: #00b894;
+  --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --shadow-hover: 0 12px 24px rgba(0, 0, 0, 0.15);
+
+  --radius-card: 16px;
+  --radius-btn: 30px;
+  --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+
+  --font-main: "Poppins", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-main);
+}
