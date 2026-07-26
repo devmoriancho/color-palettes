@@ -43,3 +43,20 @@ function generatePalette() {
 generatePalette();
 
 generateBtn.addEventListener("click", generatePalette);
+
+paletteContainer.addEventListener("click", function (event) {
+  const clickedCard = event.target.closest(".color-card");
+
+  if (!clickedCard) return;
+
+  const hexTextElement = clickedCard.querySelector(".hex-code");
+  const hexColor = hexTextElement.textContent;
+
+  navigator.clipboard.writeText(hexColor).then(function () {
+    hexTextElement.textContent = "COPIED";
+
+    setTimeout(function () {
+      hexTextElement.textContent = hexColor;
+    }, 1000);
+  });
+});
