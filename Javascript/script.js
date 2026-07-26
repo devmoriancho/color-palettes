@@ -60,3 +60,10 @@ paletteContainer.addEventListener("click", function (event) {
     }, 1000);
   });
 });
+
+window.addEventListener("keydown", function (event) {
+  if (event.code === "Space") {
+    event.preventDefault();
+    generatePalette();
+  }
+});
